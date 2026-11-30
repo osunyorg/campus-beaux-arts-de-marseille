@@ -403,6 +403,10 @@ from = "/reseaux-internationaux-recherche/la-recherche/2022-reseau-miramar/index
 to = "/les-projets/2022-reseau-miramar/"
 
 [[redirects]]
+from = "/reseaux-internationaux-recherche/la-recherche/programmes-et-projets/reseau-peinture/reseau-peinture-2021-2022/reseau-peinture-2017-2021/index.html"
+to = "/reseaux-internationaux-recherche/la-recherche/programmes-et-projets/reseau-peinture/reseau-peinture-2017-2021/"
+
+[[redirects]]
 from = "/lecole-ses-engagements/nous-connaitre/personnes/pierre-louis-albert/index.html"
 to = "/personnes/pierre-louis-albert/"
 
