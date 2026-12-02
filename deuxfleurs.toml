@@ -695,10 +695,6 @@ from = "/lecole-ses-engagements/nous-connaitre/personnes/equipe-editoriale/index
 to = "/personnes/equipe-editoriale/"
 
 [[redirects]]
-from = "/lecole-ses-engagements/nous-connaitre/personnes/gilbert-viale/index.html"
-to = "/personnes/gilbert-viale/"
-
-[[redirects]]
 from = "/reseaux-internationaux-recherche/la-recherche/relations-internationales/residences-internationales-pour-les-diplomees-1/miramar/index.html"
 to = "/les-projets/relations-internationales/miramar/"
 
