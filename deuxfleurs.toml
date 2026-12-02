@@ -27,10 +27,6 @@ from = "/personnes/categories/professeures/professeures-ifamm/index.html"
 to = "/personnes/categories/professeures-ifamm/"
 
 [[redirects]]
-from = "/projets/2022-les-milieux-associes/index.html"
-to = "/les-projets/2022-les-milieux-associes/"
-
-[[redirects]]
 from = "/reseaux-internationaux-recherche/la-recherche/offre-de-formation/index.html"
 to = "/les-projets/offre-de-formation/"
 
@@ -371,10 +367,6 @@ from = "/projets/offre-de-formation/option-art/option-art-cycle-1-licence/index.
 to = "/les-projets/offre-de-formation/option-art/option-art-cycle-1-licence/"
 
 [[redirects]]
-from = "/la-recherche/2022-les-milieux-associes/index.html"
-to = "/les-projets/2022-les-milieux-associes/"
-
-[[redirects]]
 from = "/lecole-ses-engagements/nous-connaitre/personnes/olivier-sola/index.html"
 to = "/personnes/olivier-sola/"
 
@@ -417,10 +409,6 @@ to = "/personnes/cecil-serre/"
 [[redirects]]
 from = "/equipe/equipe-pedagogique/index.html"
 to = "/personnes/equipe-pedagogique/"
-
-[[redirects]]
-from = "/projets/2017-hors-peindre-reseau-peinture-2017/index.html"
-to = "/les-projets/2017-hors-peindre-reseau-peinture-2017/"
 
 [[redirects]]
 from = "/reseaux-internationaux-recherche/la-recherche/programme-doctoral-binational-en-pratique-artistique-de-la-hochschule-fur-kunste-de-breme-avec-les-b/index.html"
@@ -531,10 +519,6 @@ from = "/personnes/categories/agentes-administratifs-ba/service-programmation-re
 to = "/personnes/categories/agentes-administratifs-ba/pole-projet/service-programmation-recherche-et-editions/"
 
 [[redirects]]
-from = "/reseaux-internationaux-recherche/la-recherche/2022-les-milieux-associes/index.html"
-to = "/les-projets/2022-les-milieux-associes/"
-
-[[redirects]]
 from = "/lecole-ses-engagements/nous-connaitre/personnes/patrick-sommier/index.html"
 to = "/personnes/patrick-sommier/"
 
@@ -569,10 +553,6 @@ to = "/personnes/equipe-pedagogique/"
 [[redirects]]
 from = "/equipe/denis-prisset/index.html"
 to = "/personnes/denis-prisset/"
-
-[[redirects]]
-from = "/reseaux-internationaux-recherche/la-recherche/2016-le-bureau-des-positions-2016-2021/index.html"
-to = "/les-projets/2016-le-bureau-des-positions-2016-2021/"
 
 [[redirects]]
 from = "/lecole-ses-engagements/nous-connaitre/personnes/alice-orefice/index.html"
@@ -715,10 +695,6 @@ from = "/lecole-ses-engagements/nous-connaitre/personnes/equipe-editoriale/index
 to = "/personnes/equipe-editoriale/"
 
 [[redirects]]
-from = "/projets/2026-le-bureau-des-positions-2016-2021/index.html"
-to = "/les-projets/2016-le-bureau-des-positions-2016-2021/"
-
-[[redirects]]
 from = "/lecole-ses-engagements/nous-connaitre/personnes/gilbert-viale/index.html"
 to = "/personnes/gilbert-viale/"
 
@@ -859,10 +835,6 @@ from = "/projets/archives/index.html"
 to = "/les-projets/archives/"
 
 [[redirects]]
-from = "/projets/2016-le-bureau-des-positions-2016-2021/index.html"
-to = "/les-projets/2016-le-bureau-des-positions-2016-2021/"
-
-[[redirects]]
 from = "/lecole-ses-engagements/nous-connaitre/personnes/helene-biesse/index.html"
 to = "/personnes/helene-biesse/"
 
@@ -897,10 +869,6 @@ to = "/etudes-professionnalisation/la-vie-etudiante/tutorart-design-inter-etudia
 [[redirects]]
 from = "/projets/offre-de-formation/index.html"
 to = "/les-projets/offre-de-formation/"
-
-[[redirects]]
-from = "/projets/2027-hors-peindre-reseau-peinture-2017/index.html"
-to = "/les-projets/2017-hors-peindre-reseau-peinture-2017/"
 
 [[redirects]]
 from = "/equipe/alexandra-gadoni/index.html"
@@ -1117,10 +1085,6 @@ to = "/personnes/emile-mold/"
 [[redirects]]
 from = "/agenda/jpo/index.html"
 to = "/agenda/par-type-de-projet/jpo/"
-
-[[redirects]]
-from = "/reseaux-internationaux-recherche/la-recherche/2017-hors-peindre-reseau-peinture-2017/index.html"
-to = "/les-projets/2017-hors-peindre-reseau-peinture-2017/"
 
 [[redirects]]
 from = "/lecole-ses-engagements/nous-connaitre/personnes/christophe-berdaguer/index.html"
