@@ -1063,10 +1063,6 @@ from = "/equipe/cy-lecerf-maulpoix/index.html"
 to = "/personnes/cy-lecerf-maulpoix/"
 
 [[redirects]]
-from = "/lecole-ses-engagements/nous-connaitre/personnes/sylvie-fajfrowska/index.html"
-to = "/personnes/sylvie-fajfrowska/"
-
-[[redirects]]
 from = "/reseaux-internationaux-recherche/la-recherche/2024-pilab/index.html"
 to = "/les-projets/2024-pilab/"
 
