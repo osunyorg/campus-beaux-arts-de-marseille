@@ -470,8 +470,8 @@ items:
       descendants_targets: []
       path: "/pages/reseaux-internationaux-recherche/la-recherche/doctorat-et-recherche-par-la-pratique"
       file: content/fr/pages/reseaux-internationaux-recherche/la-recherche/doctorat-et-recherche-par-la-pratique/_index.html
-    - title: Partenariats de recherche
-      slug: partenariats-de-recherche
+    - title: Partenariats scientifiques et universitaire
+      slug: partenariats-scientifiques-et-universitaire
       target: "/reseaux-internationaux-recherche/la-recherche/reseaux-et-partenariats/"
       kind: page
       new_tab: false
