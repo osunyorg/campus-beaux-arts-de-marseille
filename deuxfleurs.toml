@@ -123,10 +123,6 @@ from = "/lecole-ses-engagements/nous-connaitre/personnes/cecile-marie-castanet/i
 to = "/personnes/cecile-marie-castanet/"
 
 [[redirects]]
-from = "/lecole-ses-engagements/nous-connaitre/personnes/ludovica-matarozzo/index.html"
-to = "/personnes/ludovica-matarozzo/"
-
-[[redirects]]
 from = "/agenda/exposition-des-diplomees/index.html"
 to = "/agenda/par-type-d-evenement/exposition-des-diplomees/"
 
