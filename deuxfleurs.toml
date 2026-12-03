@@ -455,10 +455,6 @@ from = "/actualites/index.html"
 to = "/magazine/"
 
 [[redirects]]
-from = "/equipe/frederique-entrialgo/index.html"
-to = "/personnes/frederique-entrialgo/"
-
-[[redirects]]
 from = "/lecole-ses-engagements/nous-connaitre/personnes/jean-claude-ruggirello/index.html"
 to = "/personnes/jean-claude-ruggirello/"
 
@@ -773,10 +769,6 @@ to = "/personnes/categories/agentes-administratifs-ba/pole-projet/service-strate
 [[redirects]]
 from = "/projets/relations-internationales/digentart/index.html"
 to = "/les-projets/relations-internationales/digentart/"
-
-[[redirects]]
-from = "/lecole-ses-engagements/nous-connaitre/personnes/frederique-entrialgo/index.html"
-to = "/personnes/frederique-entrialgo/"
 
 [[redirects]]
 from = "/personnes/categories/agentes-administratifs-ba/service-vie-etudiante-et-egalite-des-chances/index.html"
