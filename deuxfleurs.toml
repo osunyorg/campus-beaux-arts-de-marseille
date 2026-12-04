@@ -971,6 +971,10 @@ from = "/reseaux-internationaux-recherche/la-recherche/2022-reseau-hors-peindre/
 to = "/les-projets/2022-reseau-hors-peindre/"
 
 [[redirects]]
+from = "/les-projets/2023-les-milieux-associes-deambulation/index.html"
+to = "/les-projets/2023-les-milieux-associes-deambulations/"
+
+[[redirects]]
 from = "/lecole-ses-engagements/nous-connaitre/personnes/sylvie-bertolina/index.html"
 to = "/personnes/sylvie-bertolina/"
 
