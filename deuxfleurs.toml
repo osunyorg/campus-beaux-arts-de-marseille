@@ -75,6 +75,10 @@ from = "/projets/2024-digentart/index.html"
 to = "/les-projets/2024-digentart/"
 
 [[redirects]]
+from = "/les-projets/2025-les-milieux-associes-milieux-peintures-28-fevrier-2025-1/index.html"
+to = "/les-projets/2025-les-milieux-associes-recits-de-vulnerabilite/"
+
+[[redirects]]
 from = "/etudes-professionnalisation/la-vie-etudiantes/tutorat-inter-etudiantes/index.html"
 to = "/etudes-professionnalisation/la-vie-etudiante/tutorart-design-inter-etudiantes/"
 
