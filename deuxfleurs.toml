@@ -467,6 +467,10 @@ from = "/actualites/index.html"
 to = "/magazine/"
 
 [[redirects]]
+from = "/les-projets/2017-defaire-musee-en-temps-de-destruction-1/index.html"
+to = "/les-projets/2017-positions-strategiques/"
+
+[[redirects]]
 from = "/lecole-ses-engagements/nous-connaitre/personnes/jean-claude-ruggirello/index.html"
 to = "/personnes/jean-claude-ruggirello/"
 
