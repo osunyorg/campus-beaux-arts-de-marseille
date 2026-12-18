@@ -63,6 +63,10 @@ from = "/projets/offre-de-formation/annee-1/index.html"
 to = "/les-projets/offre-de-formation/annee-1/"
 
 [[redirects]]
+from = "/les-projets/2025-seminaire-face-au-bilderatlas-mnemosyne-1/index.html"
+to = "/les-projets/2025-seminaire-deviner-decrire-dejouer/"
+
+[[redirects]]
 from = "/lecole-ses-engagements/nous-connaitre/personnes/vanessa-brito/index.html"
 to = "/personnes/vanessa-brito/"
 
