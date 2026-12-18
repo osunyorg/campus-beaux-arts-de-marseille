@@ -703,6 +703,10 @@ from = "/agenda/rencontres/index.html"
 to = "/agenda/par-type-d-evenement/rencontre/"
 
 [[redirects]]
+from = "/les-projets/2026-journee-detude-ecologies-desaffectees-etats-psychiques-et-perceptifs-10-decembre-2026/index.html"
+to = "/les-projets/2026-ecologies-desaffectees-etats-psychiques-et-perceptifs-10-decembre-2026/"
+
+[[redirects]]
 from = "/lecole-ses-engagements/nous-connaitre/personnes/categories/agentes-administratifs-ba/service-communication/index.html"
 to = "/personnes/categories/agentes-administratifs-ba/service-communication/"
 
