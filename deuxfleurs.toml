@@ -39,8 +39,16 @@ from = "/reseaux-internationaux-recherche/la-recherche/2023-programme-art-et-sav
 to = "/les-projets/2023-programme-art-et-savoir-faire-en-mediterranee/"
 
 [[redirects]]
+from = "/reseaux-internationaux-recherche/la-recherche/programmes-et-projets/reseau-peinture/reseau-peinture-2021-2022/index.html"
+to = "/reseaux-internationaux-recherche/la-recherche/programmes-et-projets/reseau-peinture/activites-reseau-peinture-2021-2022/"
+
+[[redirects]]
 from = "/reseaux-internationaux-recherche/la-recherche/relations-internationales/residences-internationales-pour-les-diplomees-1/les-actions-internationales-en-faveur-des-diplomees/index.html"
 to = "/les-projets/relations-internationales/residences-internationales-pour-les-diplomees-1/les-actions-internationales-en-faveur-des-diplomees/"
+
+[[redirects]]
+from = "/reseaux-internationaux-recherche/la-recherche/programmes-et-projets/reseau-peinture/reseau-peinture-2025-2026-1-1/index.html"
+to = "/reseaux-internationaux-recherche/la-recherche/programmes-et-projets/reseau-peinture/activites-reseau-peinture-2023-2024/"
 
 [[redirects]]
 from = "/la-recherche/index.html"
@@ -263,6 +271,10 @@ from = "/personnes/linda-chevalier/index.html"
 to = "/personnes/linda-chevallier/"
 
 [[redirects]]
+from = "/reseaux-internationaux-recherche/la-recherche/programmes-et-projets/reseau-peinture/reseau-peinture-2025-2026-1/index.html"
+to = "/reseaux-internationaux-recherche/la-recherche/programmes-et-projets/reseau-peinture/activites-reseau-peinture-2024-2025/"
+
+[[redirects]]
 from = "/agenda/soiree-speciale/index.html"
 to = "/agenda/par-type-d-evenement/soiree-speciale/"
 
@@ -383,6 +395,10 @@ from = "/lecole-ses-engagements/nous-connaitre/personnes/karen-oechsner-de-corni
 to = "/personnes/karen-oechsner-de-coninck/"
 
 [[redirects]]
+from = "/reseaux-internationaux-recherche/la-recherche/programmes-et-projets/reseau-peinture/reseau-peinture-2025-2026-1-1-1/index.html"
+to = "/reseaux-internationaux-recherche/la-recherche/programmes-et-projets/reseau-peinture/activites-reseau-peinture-2022-2023/"
+
+[[redirects]]
 from = "/lecole-ses-engagements/nous-connaitre/personnes/karine-santi-weil/index.html"
 to = "/personnes/karine-santi-weil/"
 
@@ -404,7 +420,7 @@ to = "/les-projets/2022-reseau-miramar/"
 
 [[redirects]]
 from = "/reseaux-internationaux-recherche/la-recherche/programmes-et-projets/reseau-peinture/reseau-peinture-2021-2022/reseau-peinture-2017-2021/index.html"
-to = "/reseaux-internationaux-recherche/la-recherche/programmes-et-projets/reseau-peinture/reseau-peinture-2017-2021/"
+to = "/reseaux-internationaux-recherche/la-recherche/programmes-et-projets/reseau-peinture/acitivites-reseau-peinture-2017-2021/"
 
 [[redirects]]
 from = "/lecole-ses-engagements/nous-connaitre/personnes/pierre-louis-albert/index.html"
@@ -687,6 +703,10 @@ from = "/lecole-ses-engagements/nous-connaitre/personnes/categories/agentes-admi
 to = "/personnes/categories/agentes-administratifs-ba/service-communication/"
 
 [[redirects]]
+from = "/reseaux-internationaux-recherche/la-recherche/programmes-et-projets/reseau-peinture/reseau-peinture-2025-2026/index.html"
+to = "/reseaux-internationaux-recherche/la-recherche/programmes-et-projets/reseau-peinture/activites-reseau-peinture-2025-2026/"
+
+[[redirects]]
 from = "/lecole-ses-engagements/nous-connaitre/personnes/equipe-editoriale/index.html"
 to = "/personnes/equipe-editoriale/"
 
@@ -773,6 +793,10 @@ to = "/agenda/par-type-d-evenement/concerts/"
 [[redirects]]
 from = "/lecole-ses-engagements/nous-connaitre/personnes/paul-alban-valmary/index.html"
 to = "/personnes/paul-alban-valmary/"
+
+[[redirects]]
+from = "/reseaux-internationaux-recherche/la-recherche/programmes-et-projets/reseau-peinture/reseau-peinture-2017-2021/index.html"
+to = "/reseaux-internationaux-recherche/la-recherche/programmes-et-projets/reseau-peinture/acitivites-reseau-peinture-2017-2021/"
 
 [[redirects]]
 from = "/lecole-ses-engagements/nous-connaitre/personnes/sylvain-deleneuville/index.html"
@@ -985,6 +1009,10 @@ to = "/personnes/sylvie-bertolina/"
 [[redirects]]
 from = "/lecole-ses-engagements/nous-connaitre/personnes/julien-maire/index.html"
 to = "/personnes/julien-maire/"
+
+[[redirects]]
+from = "/reseaux-internationaux-recherche/la-recherche/programmes-et-projets/reseau-peinture/reseau-peinture-2026-2027/index.html"
+to = "/reseaux-internationaux-recherche/la-recherche/programmes-et-projets/reseau-peinture/activites-reseau-peinture-2026-2027/"
 
 [[redirects]]
 from = "/lecole-ses-engagements/nous-connaitre/personnes/karine-rougier/index.html"
